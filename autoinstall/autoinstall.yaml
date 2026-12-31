@@ -7,3 +7,8 @@ autoinstall:
   packages:
     - git
     - ansible
+  storage:
+    layout:
+      name: tpm
+      match:
+        size: largest
