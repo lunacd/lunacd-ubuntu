@@ -1,0 +1,11 @@
+- name: Install gitcofnig
+  ansible.builtin.copy:
+    src: .gitconfig
+    dest: "/home/{{ user }}/.gitconfig"
+    mode: "0644"
+
+- name: Install gitignore
+  ansible.builtin.copy:
+    src: .gitignore
+    dest: "/home/{{ user }}/.gitignore"
+    mode: "0644"

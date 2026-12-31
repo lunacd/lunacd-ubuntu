@@ -1,0 +1,12 @@
+[core]
+	excludeFile = /home/haowenl/.gitignore
+	excludesFile = /home/haowenl/.gitignore
+	editor = nvim
+[user]
+	name = Haowen Liu
+	email = liu.haowen.andy@gmail.com
+	signingkey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILaGMiJdvJ5qco9/PWKpiKejZQQzY6U2Sj/kJO4VHJSU liu.haowen.andy@gmail.com"
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true

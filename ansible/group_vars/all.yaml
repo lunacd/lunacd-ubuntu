@@ -1,0 +1,28 @@
+user: haowenl
+snap_packages:
+  - name: cmake
+    classic: true
+  - name: lightcraft
+  - name: lunacd-bambu-studio
+    channel: candidate
+  - name: lunacd-gnucash
+    channel: candidate
+  - name: lunacd-mailcraft
+    channel: candidate
+  - name: lunacd-megacmd
+    channel: candidate
+  - name: lunacd-megasync
+    channel: candidate
+  - name: lxd
+  - name: photocraft
+  - name: qbittorrent-desktop-tak
+  - name: signal-desktop
+  - name: snapcraft
+    classic: true
+  - name: steam
+  - name: typst
+  - name: zed
+    classic: true
+apt_packages:
+  - google-chrome-stable
+  - nvim

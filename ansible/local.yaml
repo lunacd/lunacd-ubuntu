@@ -1,0 +1,11 @@
+- name: Configure Ubuntu Desktop
+  hosts: local
+  roles:
+    - role: base
+      tags: [base]
+    - role: snaps
+      tags: [snaps]
+    - role: gnome
+      tags: [gnome]
+    - role: dotfiles
+      tags: [dotfiles]
