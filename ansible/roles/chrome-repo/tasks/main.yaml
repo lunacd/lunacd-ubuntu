@@ -11,9 +11,3 @@
     repo: "deb [arch=amd64 signed-by=/etc/apt/keyrings/google-chrome.asc] https://dl.google.com/linux/chrome/deb/ stable main"
     filename: google-chrome
     state: present
-
-- name: Install Google Chrome
-  become: true
-  ansible.builtin.apt:
-    name: google-chrome-stable
-    state: present
