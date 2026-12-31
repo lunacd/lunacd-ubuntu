@@ -17,6 +17,7 @@ snap_packages:
   - name: photocraft
   - name: qbittorrent-desktop-tak
   - name: signal-desktop
+  - name: snap-tpmctl
   - name: snapcraft
     classic: true
   - name: steam
