@@ -2,12 +2,11 @@
   hosts: local
   roles:
     - role: chrome-repo
-      tags: [apt-repo]
+      tags: [base]
     - role: snaps
-      tags: [snaps]
+      tags: [base]
     - role: apt
-      tags: [apt]
     - role: ssh
-      tags: [ssh]
+      tags: [base]
     - role: git
-      tags: [dotfiles]
+      tags: [base]
