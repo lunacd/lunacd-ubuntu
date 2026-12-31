@@ -12,3 +12,5 @@
       tags: [base]
     - role: gnome
       tags: [base]
+    - role: shell
+      tags: [base]

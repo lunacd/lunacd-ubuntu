@@ -25,6 +25,7 @@ snap_packages:
   - name: zed
     classic: true
 apt_packages:
+  - fish
   - google-chrome-stable
   - ibus-libpinyin
   - neovim

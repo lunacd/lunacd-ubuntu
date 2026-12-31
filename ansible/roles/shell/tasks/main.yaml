@@ -1,0 +1,5 @@
+- name: Select fish as shell
+  become: true
+  ansible.builtin.user:
+    name: "{{ user }}"
+    shell: /bin/fish
