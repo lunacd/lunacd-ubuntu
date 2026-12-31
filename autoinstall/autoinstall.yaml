@@ -1,6 +1,7 @@
 autoinstall:
   version: 1
   identity:
+    realname: "Haowen Liu"
     hostname: lunacd-ubuntu
     username: haowenl
     password: "$6$zozWpn9e7sQ9JwTt$JO1WZHN8e8I7tKpRNgOIV0gV1ES.bcvW16HqTFF2BEvHkL1f1rbNStvv8C5smTsUWDE/EswuAY4gedwgi22hC1"
