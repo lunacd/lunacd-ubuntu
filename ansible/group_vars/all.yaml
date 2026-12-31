@@ -26,4 +26,5 @@ snap_packages:
     classic: true
 apt_packages:
   - google-chrome-stable
+  - ibus-libpinyin
   - neovim

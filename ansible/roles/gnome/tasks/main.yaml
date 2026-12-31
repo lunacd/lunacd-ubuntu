@@ -11,3 +11,11 @@
         "snap-store_snap-store.desktop",
       ]
     state: present
+
+- name: Enable pinyin input method
+  become: true
+  become_user: "{{ user }}"
+  community.general.dconf:
+    key: "/org/gnome/desktop/input-sources/sources"
+    value: "[('xkb', 'us'), ('ibus', 'libpinyin')]"
+    state: present
