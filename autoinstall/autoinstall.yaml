@@ -10,6 +10,7 @@ autoinstall:
     - ansible
   storage:
     layout:
-      name: tpm
+      name: hybrid
+      encrypted: yes
       match:
         size: largest
