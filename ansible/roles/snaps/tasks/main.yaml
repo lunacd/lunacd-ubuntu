@@ -6,3 +6,11 @@
     channel: "{{ item.channel | default(omit) }}"
     state: present
   loop: "{{ snap_packages }}"
+
+- name: Make snap connections
+  become: true
+  community.general.snap_connect:
+    plug: "{{ item.key }}"
+    slot: "{{ item.value }}"
+    state: present
+  loop: "{{ snap_connections | dict2items }}"

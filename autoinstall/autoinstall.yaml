@@ -14,3 +14,6 @@ autoinstall:
       encrypted: yes
       match:
         size: largest
+  user-data:
+    runcmd:
+      - su - haowenl -c "ansible-galaxy collection install community.general --upgrade"

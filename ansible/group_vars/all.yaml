@@ -24,6 +24,11 @@ snap_packages:
   - name: typst
   - name: zed
     classic: true
+snap_connections:
+  lunacd-megasync:mount-observe: ":mount-observe"
+  lunacd-mailcraft:password-manager-service: ":password-manager-service"
+  lunacd-megasync:mega-store: ":personal-files"
+  lunacd-bambu-studio:removable-media: ":removable-media"
 apt_packages:
   - fish
   - google-chrome-stable

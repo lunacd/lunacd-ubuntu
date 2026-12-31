@@ -4,7 +4,7 @@
     - role: chrome-repo
       tags: [base]
     - role: snaps
-      tags: [base]
+      tags: [snap]
     - role: apt
     - role: ssh
       tags: [base]
