@@ -33,6 +33,7 @@ snap_connections:
   lunacd-bambu-studio:removable-media: ":removable-media"
 
 apt_packages:
+  - apt-file
   - clang-22
   - clang-tidy-22
   - clangd-22
