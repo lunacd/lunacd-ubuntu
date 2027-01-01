@@ -9,3 +9,15 @@
     key: /org/gnome/desktop/datetime/automatic-timezone
     value: true
     state: present
+
+- name: Ensure ~/.config/fontconfig exists
+  ansible.builtin.file:
+    path: "/home/{{ user }}/.config/fontconfig"
+    state: directory
+    mode: "0700"
+
+- name: Use noto sans for monospace Chinese font
+  ansible.builtin.copy:
+    src: fonts.conf
+    dest: "/home/{{ user }}/.config/fontconfig/fonts.conf"
+    mode: "0644"
