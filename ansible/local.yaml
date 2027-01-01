@@ -1,6 +1,8 @@
 - name: Configure Ubuntu Desktop
   hosts: local
   roles:
+    - role: etc
+      tags: [base]
     - role: chrome-repo
       tags: [base]
     - role: snaps
