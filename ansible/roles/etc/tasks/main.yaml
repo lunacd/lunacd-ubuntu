@@ -1,3 +1,11 @@
-- name: Set timezone
-  community.general.timezone:
-    name: America/New_York
+- name: Enable location services
+  community.general.dconf:
+    key: /org/gnome/system/location/enabled
+    value: true
+    state: present
+
+- name: Enable automatic timezone
+  community.general.dconf:
+    key: /org/gnome/desktop/datetime/automatic-timezone
+    value: true
+    state: present
