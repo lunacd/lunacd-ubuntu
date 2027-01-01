@@ -33,6 +33,10 @@ snap_connections:
   lunacd-bambu-studio:removable-media: ":removable-media"
 
 apt_packages:
+  - clang-22
+  - clang-tidy-22
+  - clangd-22
+  - clang-format-22
   - fish
   - google-chrome-stable
   - ibus-libpinyin
