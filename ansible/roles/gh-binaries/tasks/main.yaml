@@ -1,0 +1,13 @@
+- name: Ensure ~/.local/bin exists
+  ansible.builtin.file:
+    path: "/home/{{ user }}/.local/bin"
+    state: directory
+    mode: "0700"
+
+- name: Install GitHub binaries
+  ansible.builtin.get_url:
+    url: "https://github.com/{{ item.repo }}/releases/download/{{ item.tag }}/{{ item.file }}"
+    dest: "/home/{{ user }}/.local/bin/{{ item.target }}"
+    checksum: "{{ item.checksum }}"
+    mode: "0744"
+  loop: "{{ gh_binaries }}"

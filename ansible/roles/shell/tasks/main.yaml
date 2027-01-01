@@ -3,3 +3,9 @@
   ansible.builtin.user:
     name: "{{ user }}"
     shell: /bin/fish
+
+- name: Install fish configuration
+  ansible.builtin.copy:
+    src: config.fish
+    dest: "/home/{{ user }}/.config/fish/"
+    mode: "0644"

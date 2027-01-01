@@ -16,3 +16,5 @@
       tags: [base]
     - role: shell
       tags: [base]
+    - role: gh-binaries
+      tags: [base]

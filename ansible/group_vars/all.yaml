@@ -1,4 +1,5 @@
 user: haowenl
+
 snap_packages:
   - name: cmake
     classic: true
@@ -24,13 +25,22 @@ snap_packages:
   - name: typst
   - name: zed
     classic: true
+
 snap_connections:
   lunacd-megasync:mount-observe: ":mount-observe"
   lunacd-mailcraft:password-manager-service: ":password-manager-service"
   lunacd-megasync:mega-store: ":personal-files"
   lunacd-bambu-studio:removable-media: ":removable-media"
+
 apt_packages:
   - fish
   - google-chrome-stable
   - ibus-libpinyin
   - neovim
+
+gh_binaries:
+  - repo: bazelbuild/bazelisk
+    tag: v1.31.0
+    file: bazelisk-linux-amd64
+    target: bazelisk
+    checksum: sha256:37c6c243a5a0d2cb6a16a74012c108c47ae9eb5c0455251881e66e7f393a4ce1
